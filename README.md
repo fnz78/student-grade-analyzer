@@ -34,4 +34,15 @@ Runtime > Run all.
 ## Concepts used
 Variables, data types, conditionals, loops, functions, lists, dictionaries,
 exception handling.
- 
+
+ ## Sample output
+```
+Roll        Name               Total  Percent  Grade  Result
+------------------------------------------------------------
+1           abhi              346.00    69.20      C    PASS
+2           adihya            345.00    69.00      C    PASS
+3           arun              373.00    74.60      B    PASS
+```
+
+## Author
+fnz78
